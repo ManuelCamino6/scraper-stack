@@ -1,0 +1,14 @@
+# Dotenv
+.env
+*.local
+*.secrets
+
+# Node
+node_modules
+dist
+
+# Docker / logs / datos
+*.pid
+*.log
+pgdata/
+.volumes/
